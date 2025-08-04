@@ -1,2 +1,0 @@
-# laço de repetição
-
